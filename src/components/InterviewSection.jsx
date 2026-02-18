@@ -1,6 +1,7 @@
 import { MessageSquare, ChevronRight } from "lucide-react";
-import piImage from "@/assets/card-pi.jpg";
+import { Personal_interview_IMG_URL } from "../imgLinks/image";
 import { Link } from "react-router-dom";
+
 const InterviewSection = () => {
   return (
     <section id="interview" className="py-16 lg:py-24 bg-muted/30">
@@ -13,11 +14,12 @@ const InterviewSection = () => {
             {/* Image */}
             <div className="relative">
               <img
-                src={piImage}
                 alt="Personal Interview"
-                className="w-full h-40 lg:h-56 object-cover opacity-80"
+                className="w-full h-48 lg:h-64 object-cover"
+                src={Personal_interview_IMG_URL}
               />
-              <div className="absolute inset-0 bg-linear-to-t from-primary via-primary/50 to-transparent" />
+
+              <div className="absolute inset-0 bg-gradient-to-t from-primary via-primary/50 to-transparent" />
 
               {/* Icon Badge */}
               <div className="absolute top-6 right-6 w-12 h-12 rounded-full bg-accent flex items-center justify-center">
@@ -30,11 +32,13 @@ const InterviewSection = () => {
               <h3 className="text-2xl lg:text-3xl font-display font-bold text-primary-foreground mb-4">
                 Personal Interview (Q&A)
               </h3>
+
               <p className="text-primary-foreground/80 leading-relaxed max-w-xl mx-auto mb-6">
                 Face-to-face interaction with the Interviewing Officer. Prepare
                 for questions about your life, achievements, current affairs,
                 and aspirations to serve the nation.
               </p>
+
               <div className="inline-flex items-center gap-2 bg-yellow-400 text-black px-4 py-2 rounded-lg text-sm font-bold shadow-md hover:bg-yellow-500 transition-colors">
                 Start Practicing
                 <ChevronRight size={18} />

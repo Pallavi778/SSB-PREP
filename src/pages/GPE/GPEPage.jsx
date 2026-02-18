@@ -1,7 +1,9 @@
 import SectionTitle from "@/components/SectionTitle.jsx";
 import TestCard from "@/components/TestCard.jsx";
 import { Target, BookOpen, PlayCircle, PlusCircle } from "lucide-react";
-import gpeImage from "@/assets/card-gpe.jpg";
+import { Aboutgpe_IMG_URL } from "../../imgLinks/image";
+import { Samplegpe_IMG_URL } from "../../imgLinks/image";
+import { GPE_Test_IMG_URL } from "../../imgLinks/image";
 import Header from "../../components/Header";
 import { isAdmin } from "@/config/admin";
 import { useAuth } from "@/lib/AuthContext";
@@ -17,7 +19,7 @@ const GPEPage = () => {
       title: "About GPE",
       description:
         "Learn what GPE is, its rules, procedure, and evaluation criteria in SSB.",
-      image: gpeImage,
+      image: Aboutgpe_IMG_URL,
       icon: BookOpen,
       href: "/gpe/about",
     },
@@ -25,7 +27,7 @@ const GPEPage = () => {
       title: "Sample GPE",
       description:
         "View sample GPE situations with explanations and model solutions.",
-      image: gpeImage,
+      image: Samplegpe_IMG_URL,
       icon: Target,
       href: "/gpe/sample",
     },
@@ -33,7 +35,7 @@ const GPEPage = () => {
       title: "GPE Test",
       description:
         "Attempt real-time GPE practice tests to improve your planning skills.",
-      image: gpeImage,
+      image: GPE_Test_IMG_URL,
       icon: PlayCircle,
       href: "/gpe/test",
     },

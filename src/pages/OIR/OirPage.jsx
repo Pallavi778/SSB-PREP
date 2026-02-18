@@ -4,7 +4,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 import { Info, Brain, PlusCircle } from "lucide-react";
-import oirImage from "@/assets/card-oir.jpg";
+import { About_OIR_IMG_URL } from "@/imgLinks/image";
+import { Practice_OIR_IMG_URL } from "@/imgLinks/image";
 
 import { isAdmin } from "@/config/admin";
 import { useAuth } from "@/lib/AuthContext";
@@ -14,7 +15,7 @@ const oirCards = [
     title: "About OIR Test",
     description:
       "Understand the Officer Intelligence Rating test, its structure, types of questions, and evaluation method in SSB.",
-    image: oirImage,
+    image: About_OIR_IMG_URL,
     icon: Info,
     href: "/oir/about",
   },
@@ -22,7 +23,7 @@ const oirCards = [
     title: "Practice OIR Test",
     description:
       "Attempt verbal and non-verbal OIR questions under timed conditions to improve speed, accuracy, and logical reasoning.",
-    image: oirImage,
+    image: Practice_OIR_IMG_URL,
     icon: Brain,
     href: "/oir/practice",
   },
@@ -57,7 +58,7 @@ const OirPage = () => {
                 <TestCard
                   title="Add New OIR Test"
                   description="Create and manage new OIR question sets for screening practice."
-                  image={oirImage}
+                  image={Practice_OIR_IMG_URL}
                   icon={PlusCircle}
                   href="/oir/admin"
                   variant="navy"

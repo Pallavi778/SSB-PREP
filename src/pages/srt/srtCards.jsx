@@ -4,14 +4,15 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 import { AlertTriangle, BookOpen, Brain } from "lucide-react";
-import srtImage from "@/assets/card-srt.jpg";
-
+import { AboutSrt_IMG_URL } from "../../imgLinks/image";
+import { SampleSrt_IMG_URL } from "../../imgLinks/image";
+import { Practicesrt_IMG_URL } from "../../imgLinks/image";
 const srtCards = [
   {
     title: "About SRT Test",
     description:
       "Understand what the Situation Reaction Test is, its rules, and how it is evaluated in SSB.",
-    image: srtImage,
+    image: AboutSrt_IMG_URL,
     icon: AlertTriangle,
     href: "/srt/about",
   },
@@ -19,7 +20,7 @@ const srtCards = [
     title: "Sample Situations",
     description:
       "Explore sample SRT situations with ideal responses to understand the test pattern.",
-    image: srtImage,
+    image: SampleSrt_IMG_URL,
     icon: BookOpen,
     href: "/srt/sample",
   },
@@ -27,7 +28,7 @@ const srtCards = [
     title: "Practice Test & AI Analysis",
     description:
       "Attempt real SRT scenarios and get AI-based analysis of your reactions and personality traits.",
-    image: srtImage,
+    image: Practicesrt_IMG_URL,
     icon: Brain,
     href: "/srt/practice",
   },

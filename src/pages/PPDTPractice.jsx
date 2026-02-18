@@ -1,6 +1,10 @@
 import SectionTitle from "@/components/SectionTitle";
 import Header from "@/components/Header";
 import TestCard from "@/components/TestCard";
+import { PPDT_Test_IMG_URL } from "@/imgLinks/image";
+import { Sample_ppdt_IMG_URL } from "@/imgLinks/image";
+import { PPDT_Story_IMG_URL } from "@/imgLinks/image";
+import { PPDT_Group_IMG_URL } from "@/imgLinks/image";
 import {
   Users,
   Image,
@@ -9,9 +13,6 @@ import {
   Plus,
   Images,
 } from "lucide-react";
-import img1 from "@/assets/card-oir.jpg";
-import img2 from "@/assets/card-ppdt.jpg";
-import img3 from "@/assets/Sampleppdt.png";
 import adminAddImg from "@/assets/Sampleppdt.png";
 import adminAllImg from "@/assets/Sampleppdt.png";
 import { isAdmin } from "@/config/admin";
@@ -22,7 +23,7 @@ const ppdtPractice = [
     title: "PPDT Test Steps & Guidelines",
     description:
       "Complete step-by-step explanation of PPDT including picture observation, story writing, narration, and group discussion with key do’s and don’ts.",
-    image: img2,
+    image: PPDT_Test_IMG_URL,
     icon: StepForward,
     href: "/practice/ppdt/steps",
   },
@@ -30,7 +31,7 @@ const ppdtPractice = [
     title: "Sample PPDT Story",
     description:
       "Learn how to frame characters and write a clear, structured PPDT story within the 4-minute time limit.",
-    image: img3,
+    image: Sample_ppdt_IMG_URL,
     icon: SwatchBook,
     href: "/practice/ppdt/sample",
   },
@@ -38,7 +39,7 @@ const ppdtPractice = [
     title: "PPDT Story Writing Practice (AI Analysis)",
     description:
       "Practice writing positive and logical PPDT stories under time pressure and get AI-based feedback.",
-    image: img1,
+    image: PPDT_Story_IMG_URL,
     icon: Image,
     href: "/practice/ppdt/PPDTImageSelect",
   },
@@ -46,7 +47,7 @@ const ppdtPractice = [
     title: "PPDT Group Discussion",
     description:
       "Learn how to effectively participate in PPDT group discussion, present your story confidently, listen to others, and show OLQs. (Service available soon)",
-    image: img3,
+    image: PPDT_Group_IMG_URL,
     icon: Users,
     href: "/practice/ppdt/gd-soon",
     disabled: true,

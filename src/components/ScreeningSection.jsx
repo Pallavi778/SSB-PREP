@@ -1,15 +1,21 @@
+
 import SectionTitle from "./SectionTitle.jsx";
 import TestCard from "./TestCard.jsx";
 import { Brain, FileText } from "lucide-react";
-import oirImage from "../assets/card-oir.jpg";
-import ppdtImage from "../assets/card-ppdt.jpg";
+// import oirImage from "../assets/card-oir.jpg";
+// import ppdtImage from "../assets/card-ppdt.jpg";
+// import { OIR_IMG_URL } from "@/imgLinks/image";
+// import { PPDT_IMG_URL } from "@/imgLinks/image";
+import { OIR_IMG_URL, PPDT_IMG_URL } from "@/imgLinks/image";
+
+
 
 const screeningTests = [
   {
     title: "OIR - Officer Intelligence Rating",
     description:
       "Verbal and non-verbal reasoning tests to assess your cognitive abilities and logical thinking capacity.",
-    image: oirImage,
+    image: OIR_IMG_URL,
     icon: Brain,
     href: "/oir",
   },
@@ -17,7 +23,7 @@ const screeningTests = [
     title: "PPDT - Picture Perception",
     description:
       "Analyze ambiguous pictures, write stories, and participate in group discussions to showcase leadership.",
-    image: ppdtImage,
+    image: PPDT_IMG_URL,
     icon: FileText,
     href: "/practice/ppdt",
   },

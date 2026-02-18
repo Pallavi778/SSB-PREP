@@ -1,8 +1,7 @@
 import SectionTitle from "./SectionTitle.jsx";
 import TestCard from "./TestCard.jsx";
 import { Target, Mic } from "lucide-react";
-import gpeImage from "@/assets/card-gpe.jpg";
-import lecturetteImage from "@/assets/card-lecturette.jpg";
+import { GPE_Test_IMG_URL, Lecturette_IMG_URL } from "@/imgLinks/image";
 
 import { Link } from "react-router-dom";
 
@@ -11,7 +10,7 @@ const gtoTests = [
     title: "GPE - Group Planning Exercise",
     description:
       "Collaborate with your group to analyze problems, discuss solutions, and plan effective strategies.",
-    image: gpeImage,
+    image: GPE_Test_IMG_URL,
     icon: Target,
     href: "/gpe",
   },
@@ -19,7 +18,7 @@ const gtoTests = [
     title: "Lecturette",
     description:
       "Deliver a 3-minute impromptu talk on given topics, showcasing your communication and knowledge.",
-    image: lecturetteImage,
+    image: Lecturette_IMG_URL,
     icon: Mic,
     href: "/lecturettes",
   },

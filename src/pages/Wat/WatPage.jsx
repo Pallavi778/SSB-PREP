@@ -4,14 +4,16 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 import { Info, BookOpen, Brain } from "lucide-react";
-import watImage from "@/assets/card-wat.jpg";
 
+import { Aboutwat_IMG_URL } from "@/imgLinks/image";
+import { Samplewat_IMG_URL } from "@/imgLinks/image";
+import { Practicewat_IMG_URL } from "@/imgLinks/image";
 const watCards = [
   {
     title: "About WAT Test",
     description:
       "Learn what the Word Association Test is, its rules, and how to attempt it effectively in SSB.",
-    image: watImage,
+    image: Aboutwat_IMG_URL,
     icon: Info,
     href: "/wat/about",
   },
@@ -19,7 +21,7 @@ const watCards = [
     title: "Sample Test",
     description:
       "Explore sample WAT words and model responses to understand the test pattern clearly.",
-    image: watImage,
+    image: Samplewat_IMG_URL,
     icon: BookOpen,
     href: "/wat/sample",
   },
@@ -27,7 +29,7 @@ const watCards = [
     title: "Practice Test & AI Analysis",
     description:
       "Attempt the WAT test in real-time and get AI-based analysis of your responses.",
-    image: watImage,
+    image: Practicewat_IMG_URL,
     icon: Brain,
     href: "/wat/practice",
   },

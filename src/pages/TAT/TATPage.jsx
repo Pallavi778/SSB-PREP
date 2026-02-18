@@ -4,11 +4,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 import { Info, Image, Brain, PlusCircle } from "lucide-react";
-
-import aboutImg from "@/assets/card-tat.jpg";
-import sampleImg from "@/assets/card-tat.jpg";
-import testImg from "@/assets/card-tat.jpg";
-
+import { Sampletat_IMG_URL } from "@/imgLinks/image";
+import { TatTest_IMG_URL } from "@/imgLinks/image";
+import { Abouttat_IMG_URL } from "@/imgLinks/image";
 import { isAdmin } from "@/config/admin";
 import { useAuth } from "@/lib/AuthContext";
 
@@ -23,7 +21,7 @@ const TATPage = () => {
       title: "About TAT",
       description:
         "Understand what the Thematic Apperception Test is and why it matters in SSB.",
-      image: aboutImg,
+      image: Abouttat_IMG_URL,
       icon: Info,
       href: "/tat/about",
     },
@@ -31,7 +29,7 @@ const TATPage = () => {
       title: "Sample TAT",
       description:
         "View sample pictures and model stories to understand structure and mindset.",
-      image: sampleImg,
+      image: Sampletat_IMG_URL,
       icon: Image,
       href: "/tat/sample",
     },
@@ -39,7 +37,7 @@ const TATPage = () => {
       title: "TAT Test + AI Analysis",
       description:
         "Attempt the real-time TAT test with timer and picture sequence, then get instant AI-based OLQ and personality analysis.",
-      image: testImg,
+      image: TatTest_IMG_URL,
       icon: Brain,
       href: "/tat/test",
     },
@@ -70,7 +68,7 @@ const TATPage = () => {
                 <TestCard
                   title="Add New TAT Set"
                   description="Upload new TAT pictures, instructions, timers, and AI prompts."
-                  image={sampleImg}
+                  image={SampleTat_IMG_URL}
                   icon={PlusCircle}
                   href="/tat/admin"
                   variant="navy"

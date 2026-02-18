@@ -1,17 +1,20 @@
 import SectionTitle from "./SectionTitle.jsx";
 import TestCard from "./TestCard.jsx";
 import { Eye, PenTool, AlertCircle, Users } from "lucide-react";
-import tatImage from "@/assets/card-tat.jpg";
-import watImage from "@/assets/card-wat.jpg";
-import srtImage from "@/assets/card-srt.jpg";
-import sdtImage from "@/assets/card-sdt.jpg";
+
+import {
+  TAT_IMG_URL,
+  WAT_IMG_URL,
+  SRT_IMG_URL,
+  Sdt_IMG_URL
+} from "@/imgLinks/image";
 
 const psychTests = [
   {
     title: "TAT - Thematic Apperception Test",
     description:
       "Write creative stories based on pictures to reveal your personality traits and thought patterns.",
-    image: tatImage,
+    image: TAT_IMG_URL,
     icon: Eye,
     href: "/tat",
   },
@@ -19,7 +22,7 @@ const psychTests = [
     title: "WAT - Word Association Test",
     description:
       "Quick responses to stimulus words that reveal your spontaneous thinking and personality.",
-    image: watImage,
+    image: WAT_IMG_URL,
     icon: PenTool,
     href: "/wat",
   },
@@ -27,7 +30,7 @@ const psychTests = [
     title: "SRT - Situation Reaction Test",
     description:
       "React to everyday situations demonstrating your decision-making and problem-solving abilities.",
-    image: srtImage,
+    image: SRT_IMG_URL,
     icon: AlertCircle,
     href: "/srt",
   },
@@ -35,7 +38,7 @@ const psychTests = [
     title: "SDT - Self Description Test",
     description:
       "Describe yourself from multiple perspectives - parents, friends, teachers, and your own view.",
-    image: sdtImage,
+    image: Sdt_IMG_URL,
     icon: Users,
     href: "/sdt",
   },

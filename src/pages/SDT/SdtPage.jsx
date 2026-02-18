@@ -2,14 +2,17 @@ import SectionTitle from "@/components/SectionTitle.jsx";
 import TestCard from "@/components/TestCard.jsx";
 import Header from "@/components/Header.jsx";
 import { Info, BookOpen, Brain } from "lucide-react";
-import sdtImage from "@/assets/card-sdt.jpg";
+import { Aboutsdt_IMG_URL } from "../../imgLinks/image";
+import { SampleSDT_IMG_URL } from "../../imgLinks/image";
+
+import { Personalised_IMG_URL } from "../../imgLinks/image";
 
 const sdtCards = [
   {
     title: "About SDT Test",
     description:
       "Understand the Self Description Test, its purpose, structure, and how psychologists evaluate your personality.",
-    image: sdtImage,
+    image: Aboutsdt_IMG_URL,
     icon: Info,
     href: "/sdt/about",
   },
@@ -17,7 +20,7 @@ const sdtCards = [
     title: "Sample SDT",
     description:
       "Explore sample Self Description responses to understand the ideal format and approach.",
-    image: sdtImage,
+    image: SampleSDT_IMG_URL,
     icon: BookOpen,
     href: "/sdt/sample",
   },
@@ -25,7 +28,7 @@ const sdtCards = [
     title: "Personalised SDT with AI",
     description:
       "Write your own self-description and get AI-based analysis, feedback, and improvement suggestions.",
-    image: sdtImage,
+    image: Personalised_IMG_URL,
     icon: Brain,
     href: "/sdt/AI-soon",
   },
